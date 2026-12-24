@@ -52,6 +52,44 @@ document.addEventListener('keydown',e=>{
 async function renderStats(){let items=await all(),due=items.filter(x=>!x.due||x.due<=today()).length,mastered=items.filter(x=>x.level>=5).length;$('statsContent').replaceChildren(el('p',`Total words: ${items.length}`),el('p',`Due for review: ${due}`),el('p',`Mastered: ${mastered}`))}
 async function refresh(){await renderDictionary();await renderReview();await renderStats()}
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('hidden',x.id!==b.dataset.tab));refresh()}));$('search').addEventListener('input',renderDictionary);
-$('exportBtn').onclick=async()=>{let data={format:'vocabulary-garden-v1',exported:new Date().toISOString(),words:await all()};let url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='vocabulary-garden-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
-$('restoreFile').addEventListener('change',async e=>{let file=e.target.files[0];if(!file)return;try{let data=JSON.parse(await file.text());if(data.format!=='vocabulary-garden-v1'||!Array.isArray(data.words))throw Error('Invalid backup format');if(!confirm('Restore '+data.words.length+' entries? Existing matching words will be overwritten.'))return;for(let item of data.words){if(!item||typeof item.word!=='string'||!item.word.trim()||!Array.isArray(item.examples))continue;let clean={...makeEntry(item.word),...item,key:keyOf(item.word),examples:item.examples.filter(x=>typeof x==='string').slice(0,3)};await put(clean)}$('backupStatus').textContent='Backup restored.';refresh()}catch(err){$('backupStatus').textContent='Could not restore backup: '+err.message}});
+let backupBusy=false;
+$('exportBtn').addEventListener('click',async()=>{
+ if(backupBusy)return;backupBusy=true;const btn=$('exportBtn');btn.disabled=true;
+ try{
+  const words=await all();
+  const data={format:'vocabulary-garden-v1',exported:new Date().toISOString(),words};
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;
+  a.download='vocabulary-garden-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  $('backupStatus').textContent=`Backup prepared: ${words.length} words (${Math.ceil(blob.size/1024)} KB). Check your Downloads folder.`;
+ }catch(e){$('backupStatus').textContent='Export failed: '+e.message}
+ finally{backupBusy=false;btn.disabled=false}
+});
+$('restoreFile').addEventListener('change',async e=>{
+ const input=e.target,file=input.files[0];if(!file)return;
+ try{
+  const data=JSON.parse(await file.text());
+  if(data.format!=='vocabulary-garden-v1'||!Array.isArray(data.words))throw Error('Invalid backup format');
+  if(data.words.length>100000)throw Error('Backup has too many entries');
+  const valid=[];const seen=new Set();
+  for(const item of data.words){
+   if(!item||typeof item.word!=='string'||!item.word.trim()||!Array.isArray(item.examples))throw Error('Backup contains an invalid entry');
+   const key=keyOf(item.word);if(seen.has(key))throw Error('Backup contains duplicate words');seen.add(key);
+   valid.push({...makeEntry(item.word),...item,key,word:item.word.trim(),examples:item.examples.filter(x=>typeof x==='string').slice(0,3)});
+  }
+  if(!confirm(`Restore ${valid.length} words? Existing matching entries will be overwritten; other words will remain.`))return;
+  // One IndexedDB transaction: either all entries are written or none are.
+  await new Promise((resolve,reject)=>{
+   const tx=db.transaction(STORE,'readwrite');const store=tx.objectStore(STORE);
+   for(const item of valid)store.put(item);
+   tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||Error('Restore cancelled'));
+  });
+  $('backupStatus').textContent=`Restored ${valid.length} words successfully. Existing unmatched words were kept.`;
+  await refresh();
+ }catch(err){$('backupStatus').textContent='Restore failed: '+err.message}
+ finally{input.value=''} // Allows choosing the same backup again.
+});
 (async()=>{try{db=await openDB();await refresh()}catch(err){alert('Browser storage is unavailable: '+err.message)}})();
