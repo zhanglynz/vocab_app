@@ -1,6 +1,6 @@
 {
   "format": "vocabulary-garden-v1",
-  "exported": "2026-12-24T00:55:48.811Z",
+  "exported": "2026-12-24T01:56:03.288Z",
   "words": [
     {
       "key": "ambiguous",
@@ -30,6 +30,30 @@
       "added": "2026-12-24"
     },
     {
+      "key": "dictum",
+      "word": "dictum",
+      "ipa": "/ˈdɪk.təm/",
+      "meaning": "An authoritative statement; a dogmatic saying; a maxim, an apothegm.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "entice",
+      "word": "entice",
+      "ipa": "",
+      "meaning": "To lure; to attract by arousing desire or hope.",
+      "examples": [
+        "I enticed the little bear into the trap with a pot of honey."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/entice-ca.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
       "key": "intricate",
       "word": "intricate",
       "ipa": "/ˈɪn.tɹɪ.kət/",
@@ -54,12 +78,72 @@
       "added": "2026-12-24"
     },
     {
+      "key": "pellet",
+      "word": "pellet",
+      "ipa": "/ˈpɛlɪt/",
+      "meaning": "A small, compressed, hard chunk of matter.",
+      "examples": [
+        "a pellet of wood, paper, or ore"
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/pellet-uk.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "perpetuate",
+      "word": "perpetuate",
+      "ipa": "",
+      "meaning": "To make perpetual; to preserve from extinction or oblivion.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "plight",
+      "word": "plight",
+      "ipa": "/plaɪt/",
+      "meaning": "A dire or unfortunate situation.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/plight-us.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
       "key": "resilient",
       "word": "resilient",
       "ipa": "",
       "meaning": "(of objects or substances) Returning quickly to original shape after force is applied; elastic.",
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/resilient-us.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "supposition",
+      "word": "supposition",
+      "ipa": "/ˌsʌpəˈzɪʃən/",
+      "meaning": "Something that is supposed; an assumption made to account for known facts, conjecture.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "yearning",
+      "word": "yearning",
+      "ipa": "/ˈjɜːnɪŋ/",
+      "meaning": "To long, have a strong desire (for something).",
+      "examples": [
+        "All I yearn for is a simple life.",
+        "She had a yearning to see her long-lost sister again."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/yearning-us.mp3",
       "level": 0,
       "due": "2026-12-24",
       "added": "2026-12-24"
