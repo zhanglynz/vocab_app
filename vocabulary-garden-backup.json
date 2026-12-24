@@ -1,0 +1,68 @@
+{
+  "format": "vocabulary-garden-v1",
+  "exported": "2026-12-24T00:55:48.811Z",
+  "words": [
+    {
+      "key": "ambiguous",
+      "word": "ambiguous",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "meaning": "Open to multiple interpretations.",
+      "examples": [
+        "The politician was criticized for his ambiguous statements and lack of precision.",
+        "He gave an ambiguous answer."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ambiguous-us.mp3",
+      "level": 1,
+      "due": "2026-12-31",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "contemplate",
+      "word": "contemplate",
+      "ipa": "/ˈkɒn.təmˌpleɪt/",
+      "meaning": "To look at on all sides or in all its aspects; to view or consider with continued attention; to regard with deliberate care; to meditate on; to study, ponder, or consider.",
+      "examples": [
+        "I contemplated doing the project myself, but it would have taken too long."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/contemplate-us.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "intricate",
+      "word": "intricate",
+      "ipa": "/ˈɪn.tɹɪ.kət/",
+      "meaning": "Having a great deal of fine detail or complexity.",
+      "examples": [
+        "The architecture of this clock is very intricate."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/intricate-1-us.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "meticulous",
+      "word": "meticulous",
+      "ipa": "/mɨˈtɪkjuləs/",
+      "meaning": "Characterized by very precise, conscientious attention to details.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/meticulous-uk.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "resilient",
+      "word": "resilient",
+      "ipa": "",
+      "meaning": "(of objects or substances) Returning quickly to original shape after force is applied; elastic.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/resilient-us.mp3",
+      "level": 0,
+      "due": "2026-12-24",
+      "added": "2026-12-24"
+    }
+  ]
+}
