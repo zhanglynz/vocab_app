@@ -1,6 +1,6 @@
 {
   "format": "vocabulary-garden-v1",
-  "exported": "2026-12-24T01:56:03.288Z",
+  "exported": "2026-12-25T03:00:06.570Z",
   "words": [
     {
       "key": "ambiguous",
@@ -17,6 +17,19 @@
       "added": "2026-12-24"
     },
     {
+      "key": "constellation",
+      "word": "constellation",
+      "ipa": "/ˌkɒn.stəˈleɪ.ʃən/",
+      "meaning": "An asterism, an arbitrary formation of stars perceived as a figure or pattern, or a division of the sky including it, especially one officially recognised by astronomers.",
+      "examples": [
+        "A constellation of possibilities."
+      ],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
       "key": "contemplate",
       "word": "contemplate",
       "ipa": "/ˈkɒn.təmˌpleɪt/",
@@ -25,8 +38,8 @@
         "I contemplated doing the project myself, but it would have taken too long."
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/contemplate-us.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-31",
       "added": "2026-12-24"
     },
     {
@@ -36,8 +49,8 @@
       "meaning": "An authoritative statement; a dogmatic saying; a maxim, an apothegm.",
       "examples": [],
       "audio": "",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-31",
       "added": "2026-12-24"
     },
     {
@@ -49,9 +62,37 @@
         "I enticed the little bear into the trap with a pot of honey."
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/entice-ca.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-31",
       "added": "2026-12-24"
+    },
+    {
+      "key": "flabbergast",
+      "word": "flabbergast",
+      "ipa": "/ˈflæbə(ˌ)ɡɑːst/",
+      "meaning": "An awkward person.",
+      "examples": [
+        "His flabbergast was so great he couldn’t even come up with a plausible answer.",
+        "He was flabbergasted to find that his work had been done for him before he began."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/flabbergast-au.mp3",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "imbued",
+      "word": "imbued",
+      "ipa": "",
+      "meaning": "To wet or stain an object completely with some physical quality.",
+      "examples": [
+        "The shirt was imbued with his scent.",
+        "The entire text is imbued with the sense of melancholy and hopelessness."
+      ],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
     },
     {
       "key": "intricate",
@@ -62,8 +103,8 @@
         "The architecture of this clock is very intricate."
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/intricate-1-us.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-31",
       "added": "2026-12-24"
     },
     {
@@ -74,8 +115,22 @@
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/meticulous-uk.mp3",
       "level": 0,
-      "due": "2026-12-24",
+      "due": "2026-12-25",
       "added": "2026-12-24"
+    },
+    {
+      "key": "paradigm",
+      "word": "paradigm",
+      "ipa": "/ˈpæ.ɹə.daɪm/",
+      "meaning": "A pattern, a way of doing something, especially a pattern of thought, a system of beliefs, a conceptual framework.",
+      "examples": [
+        "Thomas Kuhn's landmark “The Structure of Scientific Revolutions” got people talking about paradigm shifts, to the point the word itself now suggests an incomplete or biased perspective.",
+        "The paradigm of \"go\" is \"go, went, gone.\""
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/paradigm-au.mp3",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
     },
     {
       "key": "pellet",
@@ -86,9 +141,20 @@
         "a pellet of wood, paper, or ore"
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/pellet-uk.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-27",
       "added": "2026-12-24"
+    },
+    {
+      "key": "peripheral",
+      "word": "peripheral",
+      "ipa": "/pəˈɹɪf(ə)ɹ(ə)l/",
+      "meaning": "A peripheral device.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/peripheral-us.mp3",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
     },
     {
       "key": "perpetuate",
@@ -97,8 +163,8 @@
       "meaning": "To make perpetual; to preserve from extinction or oblivion.",
       "examples": [],
       "audio": "",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-27",
       "added": "2026-12-24"
     },
     {
@@ -108,8 +174,8 @@
       "meaning": "A dire or unfortunate situation.",
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/plight-us.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-27",
       "added": "2026-12-24"
     },
     {
@@ -119,9 +185,20 @@
       "meaning": "(of objects or substances) Returning quickly to original shape after force is applied; elastic.",
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/resilient-us.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-27",
       "added": "2026-12-24"
+    },
+    {
+      "key": "sage",
+      "word": "sage",
+      "ipa": "/seɪdʒ/",
+      "meaning": "A wise person or spiritual teacher; someone of gravity and wisdom, especially, a teacher venerable for years, and of sound judgment and prudence; a grave or stoic philosopher.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sage-us.mp3",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
     },
     {
       "key": "supposition",
@@ -130,9 +207,22 @@
       "meaning": "Something that is supposed; an assumption made to account for known facts, conjecture.",
       "examples": [],
       "audio": "",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-27",
       "added": "2026-12-24"
+    },
+    {
+      "key": "tacit",
+      "word": "tacit",
+      "ipa": "/ˈtæsɪt/",
+      "meaning": "Expressed in silence; implied, but not made explicit; silent.",
+      "examples": [
+        "tacit consent : consent by silence, or by not raising an objection"
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tacit-us.mp3",
+      "level": 0,
+      "due": "2026-12-25",
+      "added": "2026-12-25"
     },
     {
       "key": "yearning",
