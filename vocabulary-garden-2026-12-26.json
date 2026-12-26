@@ -1,6 +1,6 @@
 {
   "format": "vocabulary-garden-v1",
-  "exported": "2026-12-25T03:00:06.570Z",
+  "exported": "2026-12-26T03:38:42.367Z",
   "words": [
     {
       "key": "ambiguous",
@@ -25,8 +25,8 @@
         "A constellation of possibilities."
       ],
       "audio": "",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
     },
     {
@@ -43,6 +43,30 @@
       "added": "2026-12-24"
     },
     {
+      "key": "culminating",
+      "word": "culminating",
+      "ipa": "",
+      "meaning": "Of a heavenly body, to be at the highest point, reach its greatest altitude.",
+      "examples": [
+        "The class will culminate with a rigorous examination."
+      ],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "cybernetics",
+      "word": "cybernetics",
+      "ipa": "/ˌsaɪ.bə(ɹ)ˈnɛ.tɪks/",
+      "meaning": "The theory/science of communication and control in the animal and the machine.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
       "key": "dictum",
       "word": "dictum",
       "ipa": "/ˈdɪk.təm/",
@@ -52,6 +76,30 @@
       "level": 1,
       "due": "2026-12-31",
       "added": "2026-12-24"
+    },
+    {
+      "key": "dogma",
+      "word": "dogma",
+      "ipa": "/ˈdɒɡ.mə/",
+      "meaning": "An authoritative principle, belief or statement of opinion, especially one considered to be absolutely true and indisputable, regardless of evidence or without evidence to support it.",
+      "examples": [
+        "In the Catholic Church, new dogmas can only be declared by the pope after the extremely rare procedure ex cathedra to make them part of the official faith."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/dogma-au.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "eloquently",
+      "word": "eloquently",
+      "ipa": "",
+      "meaning": "In an eloquent manner; stated well.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "entice",
@@ -67,6 +115,49 @@
       "added": "2026-12-24"
     },
     {
+      "key": "exacted",
+      "word": "exacted",
+      "ipa": "",
+      "meaning": "To demand and enforce the payment or performance of, sometimes in a forcible or imperious way.",
+      "examples": [
+        "to exact tribute, fees, or obedience from someone",
+        "to exact revenge on someone"
+      ],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "exert",
+      "word": "exert",
+      "ipa": "/ɪɡˈzɜːt/",
+      "meaning": "To put in vigorous action.",
+      "examples": [
+        "I exerted myself in today's training.",
+        "He considered exerting his influence on John to gain an advantage for himself."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/exert-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "exposition",
+      "word": "exposition",
+      "ipa": "/ɛkspəˈzɪʃən/",
+      "meaning": "The action of exposing something to something, such as skin to the sunlight.",
+      "examples": [
+        "My reviewer said she couldn't picture the setting for my story, so I'm improving the exposition.",
+        "The first prototype was unveiled at an exposition.",
+        "I turned my research into an exposition on the traditional music of Borneo."
+      ],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
       "key": "flabbergast",
       "word": "flabbergast",
       "ipa": "/ˈflæbə(ˌ)ɡɑːst/",
@@ -76,9 +167,20 @@
         "He was flabbergasted to find that his work had been done for him before he began."
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/flabbergast-au.mp3",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
+    },
+    {
+      "key": "grandiose",
+      "word": "grandiose",
+      "ipa": "",
+      "meaning": "Large and impressive, in size, scope or extent",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "imbued",
@@ -90,9 +192,36 @@
         "The entire text is imbued with the sense of melancholy and hopelessness."
       ],
       "audio": "",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
+    },
+    {
+      "key": "ingenuity",
+      "word": "ingenuity",
+      "ipa": "/ˌɪndʒəˈn(j)uːəti/",
+      "meaning": "The ability to solve difficult problems, often in original, clever, and inventive ways.",
+      "examples": [
+        "Ingenuity is one of the characteristics of a beaver."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/ingenuity-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "innate",
+      "word": "innate",
+      "ipa": "/ɪˈneɪt/",
+      "meaning": "To cause to exist; to call into being.",
+      "examples": [
+        "innate ideas",
+        "an innate anther"
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/innate-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "intricate",
@@ -108,14 +237,25 @@
       "added": "2026-12-24"
     },
     {
+      "key": "metabolism",
+      "word": "metabolism",
+      "ipa": "/mɪˈtab.əl.ɪz.əm/",
+      "meaning": "The chemical processes that occur within a living organism in order to maintain life.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
       "key": "meticulous",
       "word": "meticulous",
       "ipa": "/mɨˈtɪkjuləs/",
       "meaning": "Characterized by very precise, conscientious attention to details.",
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/meticulous-uk.mp3",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-24"
     },
     {
@@ -128,8 +268,8 @@
         "The paradigm of \"go\" is \"go, went, gone.\""
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/paradigm-au.mp3",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
     },
     {
@@ -146,6 +286,17 @@
       "added": "2026-12-24"
     },
     {
+      "key": "pendulum",
+      "word": "pendulum",
+      "ipa": "/ˈpɛnd͡ʒələm/",
+      "meaning": "A body suspended from a fixed support so that it swings freely back and forth under the influence of gravity, commonly used to regulate various devices such as clocks.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/pendulum-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
       "key": "peripheral",
       "word": "peripheral",
       "ipa": "/pəˈɹɪf(ə)ɹ(ə)l/",
@@ -153,8 +304,19 @@
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/peripheral-us.mp3",
       "level": 0,
-      "due": "2026-12-25",
+      "due": "2026-12-26",
       "added": "2026-12-25"
+    },
+    {
+      "key": "permeate",
+      "word": "permeate",
+      "ipa": "",
+      "meaning": "",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "perpetuate",
@@ -196,9 +358,35 @@
       "meaning": "A wise person or spiritual teacher; someone of gravity and wisdom, especially, a teacher venerable for years, and of sound judgment and prudence; a grave or stoic philosopher.",
       "examples": [],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/sage-us.mp3",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
+    },
+    {
+      "key": "scarcelly",
+      "word": "scarcelly",
+      "ipa": "",
+      "meaning": "",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "secular",
+      "word": "secular",
+      "ipa": "/ˈsɛkjʊlə/",
+      "meaning": "A secular ecclesiastic, or one not bound by monastic rules.",
+      "examples": [
+        "secular clergy in Catholicism",
+        "The secular games of ancient Rome were held to mark the end of a saeculum and the beginning of the next.",
+        "The long-term growth in population and income accounts for most secular trends in economic phenomena."
+      ],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/secular-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "supposition",
@@ -220,9 +408,31 @@
         "tacit consent : consent by silence, or by not raising an objection"
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/tacit-us.mp3",
-      "level": 0,
-      "due": "2026-12-25",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-25"
+    },
+    {
+      "key": "treatise",
+      "word": "treatise",
+      "ipa": "/ˈtɹiːtɪs/",
+      "meaning": "A formal, usually lengthy, systematic discourse on some subject.",
+      "examples": [],
+      "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/treatise-us.mp3",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "triumphantly",
+      "word": "triumphantly",
+      "ipa": "",
+      "meaning": "In a triumphant manner.",
+      "examples": [],
+      "audio": "",
+      "level": 0,
+      "due": "2026-12-26",
+      "added": "2026-12-26"
     },
     {
       "key": "yearning",
@@ -234,8 +444,8 @@
         "She had a yearning to see her long-lost sister again."
       ],
       "audio": "https://api.dictionaryapi.dev/media/pronunciations/en/yearning-us.mp3",
-      "level": 0,
-      "due": "2026-12-24",
+      "level": 1,
+      "due": "2026-12-28",
       "added": "2026-12-24"
     }
   ]
